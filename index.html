@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A minimal, beautiful habit tracker to build consistency one day at a time." />
+  <title>Habit Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient background blobs -->
+  <div class="bg-blob blob-1"></div>
+  <div class="bg-blob blob-2"></div>
+
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="logo">✦ Habits</h1>
+      <div class="date-nav">
+        <button id="prev-day" class="nav-btn" aria-label="Previous day">‹</button>
+        <span id="current-date" class="date-label"></span>
+        <button id="next-day" class="nav-btn" aria-label="Next day">›</button>
+      </div>
+    </header>
+
+    <!-- Add habit form -->
+    <form id="add-habit-form" class="add-form" autocomplete="off">
+      <input
+        type="text"
+        id="habit-input"
+        class="habit-input"
+        placeholder="New habit…"
+        maxlength="60"
+        required
+      />
+      <button type="submit" class="add-btn" id="add-habit-btn">+</button>
+    </form>
+
+    <!-- Habit list -->
+    <ul id="habit-list" class="habit-list"></ul>
+
+    <!-- Empty state -->
+    <div id="empty-state" class="empty-state">
+      <span class="empty-icon">🌱</span>
+      <p>No habits yet — add one above to start growing.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
